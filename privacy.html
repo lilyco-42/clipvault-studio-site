@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — ClipVault Studio</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #1f2937; }
+      h1, h2 { color: #111827; }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy — ClipVault Studio</h1>
+    <p>Effective Date: December 30, 2026</p>
+
+    <h2>1. Local-First Data Handling</h2>
+    <p>ClipVault Studio stores your captured stream list, Swipe Vault entries, settings, and optional BYOK AI API keys locally in your browser via <code>chrome.storage.local</code>. We do not sell, rent, or trade your browsing history or saved media metadata.</p>
+
+    <h2>2. Permissions Justification</h2>
+    <ul>
+      <li><strong>webRequest</strong>: Inspects media stream URLs (e.g., <code>.m3u8</code>, <code>.mpd</code>, <code>.mp4</code>, <code>.vtt</code>) solely on active tabs to display detectable resources in the Side Panel. Private <code>Cookie</code> and <code>Authorization</code> headers are stripped before display or command export.</li>
+      <li><strong>storage</strong>: Persists user preferences, daily free-tier counters, Vault references, and activated license tokens locally.</li>
+      <li><strong>sidePanel / tabs / activeTab</strong>: Renders the creator workspace alongside the current video page and extracts public captions on explicit user click.</li>
+      <li><strong>downloads</strong>: Initiates browser downloads only when explicitly triggered by the user on non-restricted domains.</li>
+    </ul>
+
+    <h2>3. External Requests</h2>
+    <ul>
+      <li><strong>License Server</strong>: Only receives your License Key and a randomly generated anonymous <code>deviceId</code> during activation, validation, or deactivation.</li>
+      <li><strong>AI Provider (Optional BYOK)</strong>: Only invoked when you explicitly configure an API key and click an analysis action; transcript text is sent directly from your browser to your selected provider.</li>
+      <li><strong>Local Companion / Webhook (Optional)</strong>: Only invoked when explicitly configured and triggered by you.</li>
+    </ul>
+
+    <h2>4. Chrome Web Store Compliance</h2>
+    <p>ClipVault Studio strictly prohibits and disables direct media file downloads from YouTube domains in compliance with Chrome Web Store policies. On YouTube, only public transcript viewing and AI script research are provided.</p>
+
+    <h2>5. Contact</h2>
+    <p>Questions or data deletion requests: support@clipvault.studio</p>
+  </body>
+</html>
